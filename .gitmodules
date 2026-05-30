@@ -1,0 +1,3 @@
+[submodule "RedditVideoMakerBot"]
+	path = RedditVideoMakerBot
+	url = https://github.com/elebumm/RedditVideoMakerBot.git
